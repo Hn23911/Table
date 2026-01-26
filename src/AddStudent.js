@@ -86,7 +86,7 @@ export default function AddStudent({ addStudent, editStudent }) {
   };
 
   return (
-    <div className="bg-white rounded-lg shadow-lg p-6 max-w-lg mx-auto">
+    <div className="bg-white rounded-lg shadow-lg p-6 mx-auto">
       <h4 className="text-xl font-bold mb-6">
         {editingStudent ? "Edit Student" : "Add New Student"}
       </h4>
